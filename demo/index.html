@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>playcanvas-jolt demo</title>
+<link rel="icon" href="data:,">
+<style>
+body { margin: 0; overflow: hidden; background: #8080cc; font: 14px/1.5 system-ui, sans-serif; }
+#panel { position: fixed; top: 12px; left: 12px; padding: 10px 14px; background: #000a; color: #fff; border-radius: 6px; }
+#panel button { margin: 6px 6px 0 0; }
+</style>
+<script type="importmap">
+{ "imports": {
+    "playcanvas": "../node_modules/playcanvas/build/playcanvas/src/index.js",
+    "jolt-physics/wasm": "../node_modules/jolt-physics/dist/jolt-physics.wasm.js",
+    "playcanvas-jolt": "../src/index.js"
+} }
+</script>
+</head>
+<body>
+<canvas id="canvas"></canvas>
+<div id="panel">
+<div id="stats">Loading</div>
+<div>Move the capsule with WASD or the arrow keys</div>
+<button id="boxes">Drop 50 boxes</button><button id="ragdoll">Drop a ragdoll</button>
+</div>
+<script type="module" src="demo.js"></script>
+</body>
+</html>
